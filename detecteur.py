@@ -69,8 +69,8 @@ while True:
             texte="DROITE"
         else : texte="GAUCHE"
 
-        cv2.circle(image, (cx_image,cy_image), 5, (255,255,255), -1)
-        cv2.circle(image, (cx,cy), 5, (255,255,255), -1)
+        cv2.circle(image, (cx_image,cy_image), 5, (100,100,100), -1)
+        cv2.circle(image, (cx,cy), 5, (100,100,100), -1)
 
         # OpenCV utilise le format BGR (et non RGB) : (0, 0, 255) = rouge
         cv2.arrowedLine(image, (cx_image,cy_image),(cx,cy), (0,0,255), 3) 
